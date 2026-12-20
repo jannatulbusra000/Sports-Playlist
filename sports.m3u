@@ -1,3 +1,5 @@
 #EXTM3U proxy="OFF" proxy-url="https://stream-through-spark.lovable.app/api/proxy?u="
+#EXTINF:-1 tvg-logo="https://nagorik.com/wp-content/uploads/2024/04/Logo.png" group-title="Sports" proxy="OFF",Nagorik Tv BDIX
+http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=nagorik_tv&sm=.m3u8
 #EXTINF:-1 tvg-logo="https://nagorik.com/wp-content/uploads/2024/04/Logo.png" group-title="Sports" proxy="OFF",Nagorik Tv HD
 https://server420.ziboplay.info/nagorik_r/index.m3u8
