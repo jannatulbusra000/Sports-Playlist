@@ -1,4 +1,6 @@
 #EXTM3U proxy="OFF" proxy-url="https://stream-through-spark.lovable.app/api/proxy?u="
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e4/PTV_Sports.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Sports" proxy="OFF",Ptv Sports  BDIX
+http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=ptv_sports&sm=.m3u8
 #EXTINF:-1 tvg-logo="https://nagorik.com/wp-content/uploads/2024/04/Logo.png" group-title="Sports" proxy="OFF",Nagorik Tv BDIX
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=nagorik_tv&sm=.m3u8
 #EXTINF:-1 tvg-logo="https://nagorik.com/wp-content/uploads/2024/04/Logo.png" group-title="Sports" proxy="OFF",Nagorik Tv HD
