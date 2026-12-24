@@ -1,4 +1,6 @@
 #EXTM3U proxy="OFF" proxy-url="https://stream-through-spark.lovable.app/api/proxy?u="
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/eY6Yt0YDmWSheMmneYNjUD_2N5p8r2nFca9CENifrZ9TugWxrQW24oznjqBJPOFmSs2M6avemg=s900-c-k-c0x00ffffff-no-rj" group-title="Sports" proxy="OFF",T Sports HD
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/R2ssRlWl9gc/hqdefault.jpg" group-title="Sports" proxy="OFF",Discovery Bangla BDIX
 http://s1.sm-monirul.top/@sm_iptv_bd/stream.php?id=DISCOVERY.HD&sm=.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e4/PTV_Sports.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Sports" proxy="OFF",Ptv Sports  BDIX
