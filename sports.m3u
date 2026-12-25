@@ -1,7 +1,7 @@
 #EXTM3U proxy="OFF" proxy-url="https://stream-through-spark.lovable.app/api/proxy?u="
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/rq3jbqmn/file-00000000738082119fb33935244c5029.png" group-title="Trending Movies" proxy="OFF",Ramayana: Rise of a Legend 2026
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rq3jbqmn/file-00000000738082119fb33935244c5029.png" group-title="Full Movie HD" proxy="OFF",Ramayana: Rise of a Legend 2026
 https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/ramayana-rise-of-a-legend-2026--moviebaaz-com--bangla-dubbed-org-web-d-6273503c5c-v4/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/VsxXRC62/p-OM3sic-T4Yf-Jd3UKjslh-Qs1Zx-Pi.png" group-title="Trending Tv Series" proxy="OFF",Dakatiya Bashi (2026)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/VsxXRC62/p-OM3sic-T4Yf-Jd3UKjslh-Qs1Zx-Pi.png" group-title="Full Movie HD" proxy="OFF",Dakatiya Bashi (2026)
 https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/dakatiya-bashi-2026--moviebaaz-com--s01-bangla-chorki-web-dl--cinebari-d1a3fc1244-v4/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/eY6Yt0YDmWSheMmneYNjUD_2N5p8r2nFca9CENifrZ9TugWxrQW24oznjqBJPOFmSs2M6avemg=s900-c-k-c0x00ffffff-no-rj" group-title="Sports" proxy="OFF",T Sports HD
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
