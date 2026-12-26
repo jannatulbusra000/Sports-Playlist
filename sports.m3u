@@ -1,4 +1,6 @@
 #EXTM3U proxy="OFF" proxy-url="https://stream-through-spark.lovable.app/api/proxy?u="
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/TBqsyJbZ/MY-TV-Music-Logo.png" group-title="Music" proxy="OFF",My Tv Music
+https://cdn.tollyboxbd.fun/hls/drm_custom_mytv/master.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/sbru8Ukz2o5mNIyrGys2Gjt0trX.jpg" group-title="Full Movie" proxy="OFF",Shey Tuh Bojhena (2026)
 https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/shey-toh-aajo-bojhena-2026--moviebaaz-com--bengali-hq-pre-hd--cinebari-2823b0f3bc-v4/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1z7z7rSm/file-0000000019008208b32e883b03f0fd58.png" group-title="Full Movie" proxy="OFF",Bishwanno (2026)
