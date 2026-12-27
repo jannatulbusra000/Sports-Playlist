@@ -1,4 +1,6 @@
 #EXTM3U proxy="OFF" proxy-url="https://stream-through-spark.lovable.app/api/proxy?u="
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/tGS4b47RIpF3DTAkezHBqfYNTm2.jpg" group-title="Full Movie" proxy="OFF",Pehla Pyaar Doosri Baar (2026)
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/pehla-pyaar-doosri-baar-2026--moviebaaz-com--hindi--cinebari-com--1080-a53939b082-v4/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Xj5TVy1z/download-(1).jpg" group-title="Full Movie" proxy="OFF",Bachelor Point 5
 https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com---bachelor-point-2025-s05e135-140-bangla-bongobd-web-dl--2e72ac1807-v4/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.district.in/movies-assets/images/cinema/maatrubhumi-4351bfe0-e317-11f1-8f5c-63061ed68a3c.png" group-title="Full Movie" proxy="OFF",Maatrubhumi (2026)
