@@ -1,6 +1,6 @@
 #EXTM3U proxy="OFF" proxy-url="https://stream-through-spark.lovable.app/api/proxy?u="
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaxTtWHwcbYKIRAUKfRstZ6RTs34ivuG78XbIBkkTQ2Dw8CFTi2baeMTgD&s=10" group-title="Full Movie" proxy="OFF",Antarjal
-https://vod.bongobd.com/vod/vod/919f93a7400e4149a70d204beb589074/f/4/f43aa2178d4f4e7b88fb0b0d5f04576b/e663a3b792cc44ab8bb116cdfb2ae10b.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.bongo-solutions.com/919f93a7-400e-4149-a70d-204beb589074/content/b303850e-8186-438d-8269-d6b0ff70682c/385b06d7-09d7-41e5-a0c3-689233a43024.jpg" group-title="Full Movie" proxy="OFF",Dada (2026)
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/dada-2026--moviebaaz-com--telugu-camrip--cinebari-com--hq-480p-950058b174-v4/video.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/tGS4b47RIpF3DTAkezHBqfYNTm2.jpg" group-title="Full Movie" proxy="OFF",Pehla Pyaar Doosri Baar (2026)
 https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/pehla-pyaar-doosri-baar-2026--moviebaaz-com--hindi--cinebari-com--1080-a53939b082-v4/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Xj5TVy1z/download-(1).jpg" group-title="Full Movie" proxy="OFF",Bachelor Point 5
