@@ -1,5 +1,7 @@
 #EXTM3U proxy="OFF" proxy-url="https://stream-through-spark.lovable.app/api/proxy?u="
-#EXTINF:-1 tvg-logo="https://cdn.bongo-solutions.com/919f93a7-400e-4149-a70d-204beb589074/content/0f4a71c5-31f1-49bc-8edb-483b720d473d/2b200115-ba49-47df-81ae-52b0bb8620a8.jpg" group-title="Full Movie" proxy="OFF",Kalo Buo (2026)
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/9VSXvSnD0VFDqRBSgGNxjjIBzLe.jpg" group-title="Full Movie" proxy="OFF",Dear D (2026)
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/dear-d-2026--moviebaaz-com--bengali-hq-hdts--cinebari-com--1080p-11ad3db518-v4/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.bongo-solutions.com/919f93a7-400e-4149-a70d-204beb589074/content/0f4a71c5-31f1-49bc-8edb-483b720d473d/2b200115-ba49-47df-81ae-52b0bb8620a8.jpg" group-title="Full Movie" proxy="OFF",Kalo Bou (2026)
 https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/kalo-bou-2026--moviebaaz-com--bongobd-web-dl--cinebari-com--1080p-bbe013f36e-v4/video.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/5SD7MXkf3wcSVLgYtkZRkPsdEZk.jpg" group-title="Full Movie" proxy="OFF",Babli (2024)
 https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/babli-2024--moviebaaz-com--bangla-hs-web-dl--cinebari-com--1080p-f7790bacd3-v4/index.m3u8
